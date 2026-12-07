@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="413" viewBox="0 0 1040 413" role="img" aria-label="Recovery flows and GitHub Actions DEMO verification excerpt.">
+<title>Recovery flows and GitHub Actions DEMO verification excerpt.</title>
+<rect x="1" y="1" width="1038" height="411" rx="24" fill="#10141f" stroke="#384258" stroke-width="2"/>
+<text x="28" y="46" font-family="system-ui, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#b7a8ff">CORAL OUTAGE   /   RETRY DELIVERY, NOT INFERENCE</text>
+<rect x="28" y="71" width="312" height="94" rx="14" fill="#1b2335" stroke="#3a4870"/>
+<rect x="41" y="86" width="4" height="64" rx="2" fill="#7bc9ff"/>
+<text x="56" y="110" font-family="system-ui, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#7bc9ff">Output saved</text>
+<text x="56" y="138" font-family="system-ui, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#d4deef">Result remains queryable</text>
+<path d="M343,118 h18 m-7,-6 l7,6 -7,6" stroke="#a4b3cc" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="364" y="71" width="312" height="94" rx="14" fill="#1b2335" stroke="#3a4870"/>
+<rect x="377" y="86" width="4" height="64" rx="2" fill="#ffadb7"/>
+<text x="392" y="110" font-family="system-ui, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#ffadb7">FAILED / DELIVERY</text>
+<text x="392" y="138" font-family="system-ui, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#d4deef">Coral stopped</text>
+<path d="M679,118 h18 m-7,-6 l7,6 -7,6" stroke="#a4b3cc" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="700" y="71" width="312" height="94" rx="14" fill="#1b2335" stroke="#3a4870"/>
+<rect x="713" y="86" width="4" height="64" rx="2" fill="#84e7be"/>
+<text x="728" y="110" font-family="system-ui, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#84e7be">SUCCEEDED</text>
+<text x="728" y="138" font-family="system-ui, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#d4deef">Coral restored · resend output</text>
+<text x="28" y="216" font-family="system-ui, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#ffd193">KAFKA OUTAGE</text>
+<text x="241" y="216" font-family="system-ui, DejaVu Sans, sans-serif" font-size="21" font-weight="500" fill="#d4deef">202 accepted   →   QUEUED in PostgreSQL   →   Publish on recovery</text>
+<rect x="28" y="246" width="984" height="135" rx="14" fill="#0b0f19" stroke="#3a4870"/>
+<text x="50" y="279" font-family="system-ui, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#84e7be">GITHUB ACTIONS · 2026-10-07 · DEMO LOG EXCERPT</text>
+<text x="50" y="313" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="20" font-weight="500" fill="#edf2ff">$ ./scripts/recovery.ps1</text>
+<text x="50" y="342" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="17" font-weight="500" fill="#84e7be">PASS: result persistence, manual/automatic delivery replay,</text>
+<text x="50" y="367" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="17" font-weight="500" fill="#84e7be">      offline broker outbox, app restart</text>
+</svg>

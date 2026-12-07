@@ -9,6 +9,10 @@
 !/.gitattributes
 !/README.md
 !/README.en.md
+!/docs/guide.ko.md
+!/docs/guide.en.md
+!/docs/images/architecture.svg
+!/docs/images/recovery.svg
 !/docs/images/console-executions.png
 !/docs/images/console-new-execution.png
 !/docs/images/console-batch.png
