@@ -1,10 +1,16 @@
 # Event-driven LLM
 
-[English](README.en.md) · [상세 가이드](docs/guide.ko.md)
+[English](README.en.md) · [로컬 실행](#실행) · [복구 테스트](#추론은-끝났는데-전달이-실패하면) · [상세 가이드](docs/guide.ko.md)
 
 **LLM 작업을 Kafka로 처리하고, 전달이 실패하면 저장된 답변만 다시 보냅니다.**
 
 [![실제 실행 콘솔: 작업 상태, 대기·추론 시간, 저장된 결과](docs/images/console-executions.png)](docs/images/console-executions.png)
+
+## 요청에서 결과까지
+
+[![API가 PostgreSQL에 작업과 Outbox를 함께 저장합니다. Kafka Worker가 추론 결과와 새 Outbox를 저장하면 Kafka를 통해 Coral로 전달합니다.](docs/images/architecture.svg)](docs/images/architecture.svg)
+
+작업을 접수한 시점과 추론 결과가 저장된 시점에 각각 Outbox 레코드를 남깁니다. 콘솔에서 결과를 열 수 있는 시점과 Coral이 결과를 받은 시점이 다른 이유입니다.
 
 ## 실행
 
@@ -24,10 +30,6 @@ pwsh -File scripts/recovery.ps1  # 복구 테스트: 로컬 Coral·Kafka를 잠�
 ```
 
 [Ollama](docs/guide.ko.md#ollama--로컬-모델) · [Codex CLI](docs/guide.ko.md#codex-cli--windows-로그인-사용) · [작업 API](docs/guide.ko.md#작업-api)
-
-## 요청에서 결과까지
-
-[![API가 PostgreSQL에 작업과 Outbox를 함께 저장합니다. Kafka Worker가 추론 결과와 새 Outbox를 저장하면 Kafka를 통해 Coral로 전달합니다.](docs/images/architecture.svg)](docs/images/architecture.svg)
 
 ## 추론은 끝났는데 전달이 실패하면?
 
